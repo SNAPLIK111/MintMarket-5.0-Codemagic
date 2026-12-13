@@ -1,0 +1,10 @@
+.godot/
+build/
+*.ipa
+*.p12
+*.mobileprovision
+.DS_Store
+*.save
+*.profile
+.env
+
